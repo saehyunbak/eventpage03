@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="euc-kr" />
+		<title>문자스토리</title>
+		<link rel="stylesheet" href="css/reset.css"> 
+
+		<style type="text/css">
+			.event-wrap_sh{ width:100%; margin:25px 0; background:#242424; min-width:1000px;}
+			.event-wrap_sh img, .event-wrap_sh a{ margin:0 auto; display:block;}
+			.event-wrap_sh > div{ width:100%; background-repeat:no-repeat; background-position:center;}
+			.event-wrap_sh > div > div{ width:1000px; margin:0 auto;} 
+
+			.event-tit-bg{ background:url("img/event_ad/20230830/event_tit_bg.png");}
+			.event-price-bg{height:400px; background:url("img/event_ad/20230830/event_price_bg.png");}
+			.event-service-bg{height:780px; background:url("img/event_ad/20230830/event_service_bg.png");}
+
+			.event-tit{ position:relative;}
+			.event-tit img:nth-child(1){ position:absolute; top:153px; animation:event-stit1 0.8s linear infinite normal;}
+@keyframes event-stit1{
+	0%{ top:153px;}
+	50%{ top:143px;}
+	100%{ top:153px;}
+}
+			.event-tit img:nth-child(2){ position:absolute; top:359px; left:605px; animation:event-stit2 0.8s linear infinite normal;}
+@keyframes event-stit2{
+	0%{ top:359px;}
+	50%{ top:369px;}
+	100%{ top:359px;}
+}
+			.event-tit img:nth-child(3){ position:relative; z-index:99;}
+
+			.event-join{ width:1000px; margin:0 auto;}
+			.event-join a{ width:1000px; height:150px; background:#2100c5; border-radius:20px;}
+
+			.event-service::after{ clear:both; content:""; display:block;}
+			.event-service a{ float:left;}
+			.event-service a:nth-of-type(1){ width:176px;}
+			.event-service a:nth-of-type(2){ width:188px; margin:0 72px 0 73px;}
+			.event-service a:nth-of-type(3){ width:221px; margin-right:72px;}
+			.event-service a:nth-of-type(4){ width:198px;}
+			.event-service a img:nth-child(1){ margin-bottom:41px;}
+			.event-service a:hover img:nth-child(1){ position:relative; animation:event-icon 0.8s linear infinite normal;}
+@keyframes event-icon{
+	0%{ top:0px;}
+	50%{ top:-10px;}
+	100%{ top:0px;}
+}
+			.event-service a:hover img:nth-child(2){ position:relative; top:-17px;}
+			.event-service a:hover img:nth-child(3){ position:relative; top:6px;}
+
+		</style>
+	</head>
+
+	<body>
+		<div class="event-wrap_sh">
+			<div class="event-tit-bg">
+				<div class="event-tit">
+					<img src="img/event_ad/20230830/event_stit1.png" width="370" height="98" alt="사용기간제한없이">
+					<img src="img/event_ad/20230830/event_stit2.png" width="371" height="82" alt="가입하면평생가격">
+					<img src="img/event_ad/20230830/event_tit.png" width="1000" height="590" alt="신규회원무조건">
+				</div>
+			</div>
+			<div class="event-price-bg">
+				<div class="event-price"><img src="img/event_ad/20230830/event_price.gif" width="1000" height="330" alt="단문9원,장문28원,사진80원,팩스28원"></div>
+			</div>
+			<div class="event-join">
+				<a href="javascript:menu_link('join');"><img src="img/event_ad/20230830/event_join.png" width="1000" height="150" alt="신규가입바로가기"></a>
+			</div>
+			<div class="event-service-bg">
+				<div class="event-service">
+					<img src="img/event_ad/20230830/event_service_tit.png" width="1000" height="442" alt="지금가입하면평생무료:무료혜택">
+					<a href="javascript:menu_link('help_ad');;">
+						<img src="img/event_ad/20230830/event_080_icon.png" width="176" height="150" alt="-">
+						<img src="img/event_ad/20230830/event_080_tit.png" width="176" height="40" alt="080번호제공">
+						<img src="img/event_ad/20230830/event_080_text.png" width="176" height="54" alt="광고문자필수,수신거부자자동필터링">
+					</a>
+					<a href="javascript:menu_link('msg');">
+						<img src="img/event_ad/20230830/event_msg_icon.png" width="188" height="150" alt="-">
+						<img src="img/event_ad/20230830/event_msg_tit.png" width="188" height="40" alt="예약,분할기능">
+						<img src="img/event_ad/20230830/event_msg_text.png" width="188" height="54" alt="원하는날짜,시각에감편하게발송">
+					</a>
+					<a href="javascript:menu_link('guide_interlock');">
+						<img src="img/event_ad/20230830/event_link_icon.png" width="221" height="150" alt="-">
+						<img src="img/event_ad/20230830/event_link_tit.png" width="221" height="40" alt="web연동서비스">
+						<img src="img/event_ad/20230830/event_link_text.png" width="221" height="54" alt="사이트접속없이고객사웹페이지에서즉시발송">
+					</a>
+					<a href="javascript:menu_link('guide_defer');">
+						<img src="img/event_ad/20230830/event_defer_icon.png" width="198" height="150" alt="-">
+						<img src="img/event_ad/20230830/event_defer_tit.png" width="198" height="40" alt="기업형후불결제">
+						<img src="img/event_ad/20230830/event_defer_text.png" width="198" height="54" alt="사용하신만큼만매월결제하세요">
+					</a>
+				</div>
+			</div>
+		</div>
+	</body>
+</html> 
